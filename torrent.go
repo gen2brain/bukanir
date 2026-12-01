@@ -129,7 +129,7 @@ func NewTorrent(magnet string, cfg TorrentConfig) (*Torrent, error) {
 		return nil, err
 	}
 	// plain file I/O: the mmap default keeps the whole file resident while streaming
-	store := storage.NewFileOpts(storage.NewFileClientOpts{ClientBaseDir: dir, DisableMmap: true, PieceCompletion: pc})
+	store := storage.NewFileOpts(storage.NewFileClientOpts{ClientBaseDir: dir, DisableMmap: true, KeepFileModes: true, PieceCompletion: pc})
 	cc.DefaultStorage = store
 	cc.Seed = cfg.Seed
 	cc.NoDefaultPortForwarding = true

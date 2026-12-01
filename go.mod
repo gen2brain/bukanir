@@ -1,10 +1,10 @@
 module github.com/gen2brain/bukanir
 
-go 1.26.0
+go 1.27.0
 
 require (
 	github.com/PuerkitoBio/goquery v1.14.0
-	github.com/anacrolix/torrent v1.63.0
+	github.com/anacrolix/torrent v1.64.0
 	github.com/gen2brain/go-arti v0.1.2
 	github.com/huin/goupnp v1.3.1
 	github.com/kkdai/youtube/v2 v2.10.8
@@ -19,15 +19,15 @@ require (
 	github.com/anacrolix/chansync v0.8.0 // indirect
 	github.com/anacrolix/dht/v2 v2.23.1-0.20260525063928-ec3a9bd99456 // indirect
 	github.com/anacrolix/envpprof v1.6.0 // indirect
-	github.com/anacrolix/generics v0.2.0 // indirect
+	github.com/anacrolix/generics v0.3.0 // indirect
 	github.com/anacrolix/go-libutp v1.5.2-0.20260908013213-836dd42cdde6 // indirect
 	github.com/anacrolix/go-utp v0.0.0-20260908033909-9f1664acf866 // indirect
 	github.com/anacrolix/log v0.17.1-0.20251118025802-918f1157b7bb // indirect
 	github.com/anacrolix/missinggo v1.3.0 // indirect
 	github.com/anacrolix/missinggo/perf v1.0.0 // indirect
-	github.com/anacrolix/missinggo/v2 v2.12.0 // indirect
+	github.com/anacrolix/missinggo/v2 v2.13.0 // indirect
 	github.com/anacrolix/mmsg v1.1.1 // indirect
-	github.com/anacrolix/multiless v0.4.0 // indirect
+	github.com/anacrolix/multiless v0.5.0 // indirect
 	github.com/anacrolix/stm v0.5.0 // indirect
 	github.com/anacrolix/sync v0.6.0 // indirect
 	github.com/anacrolix/upnp v0.1.4 // indirect
@@ -51,7 +51,6 @@ require (
 	github.com/go-logr/stdr v1.2.2 // indirect
 	github.com/go-sourcemap/sourcemap v2.1.4+incompatible // indirect
 	github.com/google/btree v1.1.3 // indirect
-	github.com/google/go-cmp v0.7.0 // indirect
 	github.com/google/pprof v0.0.0-20261103193413-97e8293de3c4 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/huandu/xstrings v1.6.2 // indirect
@@ -106,6 +105,4 @@ require (
 	zombiezen.com/go/sqlite v1.4.2 // indirect
 )
 
-replace github.com/anacrolix/torrent => github.com/gen2brain/torrent v0.0.0-20261120121553-16530d3cbc00
-
-replace github.com/anacrolix/missinggo/v2 => github.com/gen2brain/missinggo/v2 v2.0.0-20261119233447-0f11d378157d
+replace github.com/anacrolix/torrent => github.com/gen2brain/torrent v0.0.0-20261201214630-3ebe7d55cc17
